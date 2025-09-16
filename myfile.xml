@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE yml_catalog SYSTEM "shops.dtd">
+<yml_catalog date="2025-07-22 18:30">
+  <shop>
+    <name>HardwareHub</name>
+    <company>HardwareHub ТОВ</company>
+    <url>https://hardwarehub.com.ua</url>
+    <currencies>
+      <currency id="UAH" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Процесори AMD</category>
+      <category id="2">Процесори Intel</category>
+    </categories>
+    <offers>
+
+      <!-- AMD Ryzen 5 5600 -->
+      <offer id="513" available="true">
+        <url>https://hardwarehub.com.ua/amd-ryzen-5-5600-tray/</url>
+        <price>3899</price><currencyId>UAH</currencyId><categoryId>1</categoryId>
+        <picture>https://content2.rozetka.com.ua/goods/images/big/557170234.jpg</picture>
+        <vendor>AMD</vendor><model>Ryzen 5 5600</model>
+        <name>AMD Ryzen 5 5600 (Tray)</name>
+        <description><![CDATA[Zen 3, 6 ядер/12 потоків, 3.6–4.2 ГГц, L2 3 МБ, L3 16 МБ, AM4, DDR4‑3200, PCIe 3.0, TDP 65 Вт, без iGPU, OEM]]></description>
+        <param name="Ядра">6</param><param name="Потоки">12</param>
+        <param name="Базова частота">3.6 ГГц</param><param name="Turbo">4.2 ГГц</param>
+        <param name="L2 кеш">3 МБ</param><param name="L3 кеш">16 МБ</param>
+        <param name="Сокет">AM4</param><param name="DDR4">3200 МГц</param><param name="PCIe">3.0</param>
+        <param name="TDP">65 Вт</param><param name="iGPU">Ні</param>
+      </offer>
+
+      <!-- AMD Ryzen 7 5700X -->
+      <offer id="514" available="true">
+        <url>https://hardwarehub.com.ua/amd-ryzen-7-5700x-tray/</url>
+        <price>5129</price><currencyId>UAH</currencyId><categoryId>1</categoryId>
+        <picture>https://content.rozetka.com.ua/goods/images/big/557659431.jpg</picture>
+        <vendor>AMD</vendor><model>Ryzen 7 5700X</model>
+        <name>AMD Ryzen 7 5700X (Tray)</name>
+        <description><![CDATA[Zen 3, 8 ядер/16 потоків, 3.4–4.6 ГГц, L2 4 МБ, L3 32 МБ, AM4, DDR4‑3200, PCIe 4.0, TDP 65 Вт, без iGPU]]></description>
+        <param name="Ядра">8</param><param name="Потоки">16</param>
+        <param name="Базова частота">3.4 ГГц</param><param name="Turbo">4.6 ГГц</param>
+        <param name="L2 кеш">4 МБ</param><param name="L3 кеш">32 МБ</param><param name="Сокет">AM4</param>
+        <param name="DDR4">3200 МГц</param><param name="PCIe">4.0</param>
+        <param name="TDP">65 Вт</param><param name="iGPU">Ні</param>
+      </offer>
+
+      <!-- AMD Ryzen 5 7500F -->
+      <offer id="515" available="true">
+        <url>https://hardwarehub.com.ua/amd-ryzen-5-7500f/</url>
+        <price>5999</price><currencyId>UAH</currencyId><categoryId>1</categoryId>
+        <picture>https://content2.rozetka.com.ua/goods/images/big/551266995.jpg</picture>
+        <vendor>AMD</vendor><model>Ryzen 5 7500F</model>
+        <name>AMD Ryzen 5 7500F (Tray)</name>
+        <description><![CDATA[Zen 4, 6 ядер/12 потоків, 3.7–5.0 ГГц, L2 6 МБ, L3 32 МБ, AM5, DDR5‑5200, PCIe 5.0, TDP 65 Вт, без iGPU]]></description>
+        <param name="Ядра">6</param><param name="Потоки">12</param>
+        <param name="Базова частота">3.7 ГГц</param><param name="Turbo">5.0 ГГц</param>
+        <param name="L2 кеш">6 МБ</param><param name="L3 кеш">32 МБ</param><param name="Сокет">AM5</param>
+        <param name="DDR5">5200 МГц</param><param name="PCIe">5.0</param><param name="TDP">65 Вт</param>
+        <param name="iGPU">Ні</param>
+      </offer>
+
+      <!-- AMD Ryzen 5 8400F -->
+      <offer id="517" available="false">
+        <url>https://hardwarehub.com.ua/amd-ryzen-58400f-tray/</url>
+        <price>3999</price><currencyId>UAH</currencyId><categoryId>1</categoryId>
+        <picture>https://content1.rozetka.com.ua/goods/images/big/489787345.jpg</picture>
+        <vendor>AMD</vendor><model>Ryzen 5 8400F</model>
+        <name>AMD Ryzen 5 8400F (OEM)</name>
+        <description><![CDATA[Zen 4, 6 ядер/12 потоків, 3.7–4.8 ГГц, L2 6 МБ, L3 16 МБ, AM5, DDR5‑5200, PCIe 5.0, TDP 65 Вт, без iGPU]]></description>
+        <param name="Ядра">6</param><param name="Потоки">12</param>
+        <param name="Базова частота">3.7 ГГц</param><param name="Turbo">4.8 ГГц</param>
+        <param name="L2 кеш">6 МБ</param><param name="L3 кеш">16 МБ</param><param name="Сокет">AM5</param>
+        <param name="DDR5">5200 МГц</param><param name="PCIe">5.0</param><param name="TDP">65 Вт</param>
+        <param name="iGPU">Ні</param>
+      </offer>
+
+      <!-- AMD Ryzen 7 7700 -->
+      <offer id="518" available="true">
+        <url>https://hardwarehub.com.ua/amd-ryzen-7-7700-tray/</url>
+        <price>8399</price><currencyId>UAH</currencyId><categoryId>1</categoryId>
+        <picture>https://content1.rozetka.com.ua/goods/images/big/492378402.jpg</picture>
+        <vendor>AMD</vendor><model>Ryzen 7 7700</model>
+        <name>AMD Ryzen 7 7700 (OEM)</name>
+        <description><![CDATA[Zen 4, 8 ядер/16 потоків, 3.8–5.3 ГГц, L2 8 МБ, L3 32 МБ, AM5, DDR5‑5200, PCIe 5.0, TDP 65 Вт, має Radeon iGPU]]></description>
+        <param name="Ядра">8</param><param name="Потоки">16</param>
+        <param name="Базова частота">3.8 ГГц</param><param name="Turbo">5.3 ГГц</param>
+        <param name="L2 кеш">8 МБ</param><param name="L3 кеш">32 МБ</param><param name="Сокет">AM5</param>
+        <param name="DDR5">5200 МГц</param><param name="PCIe">5.0</param><param name="TDP">65 Вт</param>
+        <param name="iGPU">Так</param>
+      </offer>
+
+      <!-- AMD Ryzen 5 9600X -->
+      <offer id="520" available="true">
+        <url>https://hardwarehub.com.ua/amd-ryzen-5-9600x-tray/</url>
+        <price>8499</price><currencyId>UAH</currencyId><categoryId>1</categoryId>
+        <picture>https://hardwarehub.com.ua/content/images/21/amd-ryzen-5-9600x-tray-54613386907983_+8d62c54cf0.jpg</picture>
+        <vendor>AMD</vendor><model>Ryzen 5 9600X</model>
+        <name>AMD Ryzen 5 9600X (Tray)</name>
+        <description><![CDATA[Zen 5, 6 ядер/12 потоків, 3.9–5.4 ГГц, L1 80 KB/ядро, L2 6 МБ, L3 32 МБ, AM5, DDR5‑5600, PCIe 5.0, TDP 65 Вт, має Radeon iGPU]]></description>
+        <param name="Ядра">6</param><param name="Потоки">12</param>
+        <param name="Базова частота">3.9 ГГц</param><param name="Turbo">5.4 ГГц</param>
+        <param name="L2 кеш">6 МБ</param><param name="L3 кеш">32 МБ</param><param name="Сокет">AM5</param>
+        <param name="DDR5">5600 МГц</param><param name="PCIe">5.0</param><param name="TDP">65 Вт</param>
+        <param name="iGPU">Так</param>
+      </offer>
+
+      <!-- AMD Ryzen 5 7600X -->
+      <offer id="521" available="true">
+        <url>https://hardwarehub.com.ua/amd-ryzen-5-7600x-box/</url>
+        <price>7299</price><currencyId>UAH</currencyId><categoryId>1</categoryId>
+        <picture>https://content2.rozetka.com.ua/goods/images/big/578380699.jpg</picture>
+        <vendor>AMD</vendor><model>Ryzen 5 7600X</model>
+        <name>AMD Ryzen 5 7600X (BOX)</name>
+        <description><![CDATA[Zen 4, 6 ядер/12 потоків, 4.7–5.3 ГГц, L1 64 KB/ядро, L2 6 МБ, L3 32 МБ, AM5, DDR5‑5200, PCIe 5.0, TDP 105 Вт, має Radeon iGPU]]></description>
+        <param name="Ядра">6</param><param name="Потоки">12</param>
+        <param name="Базова частота">4.7 ГГц</param><param name="Turbo">5.3 ГГц</param>
+        <param name="L2 кеш">6 МБ</param><param name="L3 кеш">32 МБ</param><param name="Сокет">AM5</param>
+        <param name="DDR5">5200 МГц</param><param name="PCIe">5.0</param><param name="TDP">105 Вт</param>
+        <param name="iGPU">Так</param>
+      </offer>
+
+      <!-- AMD Ryzen 7 7800X3D -->
+      <offer id="524" available="true">
+        <url>https://hardwarehub.com.ua/amd-ryzen-7-7800x3d/</url>
+        <price>15599</price><currencyId>UAH</currencyId><categoryId>1</categoryId>
+        <picture>https://content2.rozetka.com.ua/goods/images/big/578380697.jpg</picture>
+        <vendor>AMD</vendor><model>Ryzen 7 7800X3D</model>
+        <name>AMD Ryzen 7 7800X3D (OEM)</name>
+        <description><![CDATA[Zen 4 + 3D V‑Cache, 8 ядер/16 потоків, 4.2–5.0 ГГц, L2 8 МБ, L3 96 МБ, AM5, DDR5‑5200, PCIe 5.0, TDP 120 Вт, має Radeon iGPU]]></description>
+        <param name="Ядра">8</param><param name="Потоки">16</param>
+        <param name="Базова частота">4.2 ГГц</param><param name="Turbo">5.0 ГГц</param>
+        <param name="L2 кеш">8 МБ</param><param name="L3 кеш">96 МБ</param><param name="Сокет">AM5</param>
+        <param name="DDR5">5200 МГц</param><param name="PCIe">5.0</param><param name="TDP">120 Вт</param>
+        <param name="iGPU">Так</param>
+      </offer>
+
+      <!-- AMD Ryzen 7 9700X -->
+      <offer id="525" available="true">
+        <url>https://hardwarehub.com.ua/amd-ryzen-7-9700x/</url>
+        <price>12499</price><currencyId>UAH</currencyId><categoryId>1</categoryId>
+        <picture>https://content1.rozetka.com.ua/goods/images/big/578425809.jpg</picture>
+        <vendor>AMD</vendor><model>Ryzen 7 9700X</model>
+        <name>AMD Ryzen 7 9700X (OEM)</name>
+        <description><![CDATA[Zen 5, 8 ядер/16 потоків, 3.8–5.5 ГГц, L2 8 МБ, L3 32 МБ, AM5, DDR5‑5600, PCIe 5.0, TDP 65 Вт, має Radeon iGPU]]></description>
+        <param name="Ядра">8</param><param name="Потоки">16</param>
+        <param name="Базова частота">3.8 ГГц</param><param name="Turbo">5.5 ГГц</param>
+        <param name="L2 кеш">8 МБ</param><param name="L3 кеш">32 МБ</param><param name="Сокет">AM5</param>
+        <param name="DDR5">5600 МГц</param><param name="PCIe">5.0</param><param name="TDP">65 Вт</param>
+        <param name="iGPU">Так</param>
+      </offer>
+
+      <!-- Intel Core i5-13400F -->
+      <offer id="516" available="false">
+        <url>https://hardwarehub.com.ua/intel-core-i5-13400f-tray/</url>
+        <price>5799</price><currencyId>UAH</currencyId><categoryId>2</categoryId>
+        <picture>https://hardwarehub.com.ua/content/images/17/intel-core-i5-13400f-tray-45034649590353_+1610004b18.jpg</picture>
+        <vendor>Intel</vendor><model>Core i5-13400F</model>
+        <name>Intel Core i5‑13400F (Tray)</name>
+        <description><![CDATA[Raptor Lake 13th Gen: 10 ядер (6P+4E)/16 потоків, 2.5/1.8→4.6/3.3 ГГц, L2 9.5 МБ, L3 20 МБ, LGA1700, DDR4‑3200/DDR5‑4800, PCIe 5.0, TDP 65 Вт, без iGPU]]></description>
+        <param name="Ядра">10 (6P+4E)</param><param name="Потоки">16</param>
+        <param name="Turbo P/E">4.6/3.3 ГГц</param><param name="L2 кеш">9.5 МБ</param><param name="L3 кеш">20 МБ</param>
+        <param name="Сокет">LGA1700</param><param name="DDR4">3200</param><param name="DDR5">4800</param><param name="PCIe">5.0</param>
+        <param name="TDP">65 Вт</param><param name="iGPU">Ні</param>
+      </offer>
+
+      <!-- Intel Core i5-14600KF -->
+      <offer id="519" available="true">
+        <url>https://hardwarehub.com.ua/intel-core-i5-14600kf-tray/</url>
+        <price>7655</price><currencyId>UAH</currencyId><categoryId>2</categoryId>
+        <picture>https://content.rozetka.com.ua/goods/images/big/504624939.jpg</picture>
+        <vendor>Intel</vendor><model>Core i5-14600KF</model>
+        <name>Intel Core i5‑14600KF (Tray)</name>
+        <description><![CDATA[Raptor Lake Refresh 14th Gen: 14 ядер (6P+8E)/20 потоків, 3.5/2.6→5.3/4.0 ГГц, L2 20 МБ, L3 24 МБ, LGA1700, DDR4/DDR5, PCIe 5.0, TDP 125 Вт, без iGPU]]></description>
+        <param name="Ядра">14 (6P+8E)</param><param name="Потоки">20</param><param name="Сокет">LGA1700</param>
+        <param name="PCIe">5.0</param><param name="TDP">125 Вт</param><param name="iGPU">Ні</param>
+      </offer>
+
+      <!-- Intel Core i5-14400F -->
+      <offer id="522" available="false">
+        <url>https://hardwarehub.com.ua/intel-core-i5-14400f-oem/</url>
+        <price>5799</price><currencyId>UAH</currencyId><categoryId>2</categoryId>
+        <picture>https://hardwarehub.com.ua/content/images/23/intel-core-i5-14400f-oem-45737984628073_+d2ff28d97c.jpg</picture>
+        <vendor>Intel</vendor><model>Core i5-14400F</model>
+        <name>Intel Core i5‑14400F (OEM)</name>
+        <description><![CDATA[Raptor Lake Refresh 14th Gen: 10 ядер (6P+4E)/16 потоків, 2.5/1.8→4.7/3.5 ГГц, L2 9.5 МБ, L3 20 МБ, LGA1700, DDR4/DDR5, PCIe 5.0, TDP 65 Вт, без iGPU]]></description>
+        <param name="Ядра">10 (6P+4E)</param><param name="Потоки">16</param><param name="Turbo P/E">4.7/3.5 ГГц</param><param name="L2 кеш">9.5 МБ</param><param name="L3 кеш">20 МБ</param>
+        <param name="Сокет">LGA1700</param><param name="DDR4">3200</param><param name="DDR5">4800</param><param name="PCIe">5.0</param><param name="TDP">65 Вт</param><param name="iGPU">Ні</param>
+      </offer>
+
+    </offers>
+  </shop>
+</yml_catalog>
